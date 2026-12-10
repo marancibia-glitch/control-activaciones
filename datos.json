@@ -22551,6 +22551,33 @@
                           "observaciones":  "Implementación de stickers (no es evento con promotoras por turno). Fecha: lo antes posible, prioridad alta; no requiere autorización previa. Estado: material recibido, esperando imagen de referencia y ubicación que valida el cliente. PENDIENTE: N° PPTO viene incompleto (BCPU2720261200, 14 caracteres; confirmar). ACTUALIZADO 09/12: Daniela Perera pide con urgencia la carta Gantt con fechas de implementación para que el cliente informe a los locales.",
                           "msg_id":  "1a25c188c9717d25",
                           "asunto":  "Implementación CCU/ Don Salva - Sticker Kem Xtreme"
+                      },
+                      {
+                          "id":  "2026-12-075",
+                          "fecha_solicitud":  "2026-12-09",
+                          "ejecutivo_solicitante":  "Daniela Perera",
+                          "solicitante_cliente":  "",
+                          "presupuesto":  "ECSU27202612001",
+                          "cliente":  "CCU",
+                          "campana":  "Implementación Cubreislas Watts Selección",
+                          "tipo":  "Activación",
+                          "cadena":  "Jumbo",
+                          "nombre_local":  "6 locales Jumbo RM (detalle en planilla Google Sheets JUM-2612-WSELECCION-360)",
+                          "comuna":  "",
+                          "region":  "Metropolitana",
+                          "fecha_inicio":  null,
+                          "fecha_termino":  null,
+                          "horario":  "",
+                          "duracion_horas":  null,
+                          "cant_promotores":  null,
+                          "turnos":  null,
+                          "pago_por_turno":  null,
+                          "compra_producto":  0,
+                          "fondo_insumos":  0,
+                          "gestion_counter":  0,
+                          "observaciones":  "Implementación de cubreislas (material en sala, no promotoras por turno) en 6 locales Jumbo RM. Fecha: lo antes posible, idealmente esta semana (campaña comenzó el 1/12); prioridad alta; piden planificación y carta Gantt. Adjuntos: QR y arte (imágenes) y PDF, sin turnos. PPTO ECSU27202612001 (prefijo ECSU = CCU). Pago por turno y fecha exacta PENDIENTES.",
+                          "msg_id":  "1a25c254ffb532a4",
+                          "asunto":  "Implementación CCU/ Cubreislas Watts Selección."
                       }
                   ]
 }
