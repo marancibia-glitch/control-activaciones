@@ -22578,6 +22578,33 @@
                           "observaciones":  "Implementación de cubreislas (material en sala, no promotoras por turno) en 6 locales Jumbo RM. Fecha: lo antes posible, idealmente esta semana (campaña comenzó el 1/12); prioridad alta; piden planificación y carta Gantt. Adjuntos: QR y arte (imágenes) y PDF, sin turnos. PPTO ECSU27202612001 (prefijo ECSU = CCU). Pago por turno y fecha exacta PENDIENTES.",
                           "msg_id":  "1a25c254ffb532a4",
                           "asunto":  "Implementación CCU/ Cubreislas Watts Selección."
+                      },
+                      {
+                          "id":  "2026-12-076",
+                          "fecha_solicitud":  "2026-12-10",
+                          "ejecutivo_solicitante":  "Yasmín Pavéz",
+                          "solicitante_cliente":  "Carlos Eyzaguirre",
+                          "presupuesto":  "AGTU12202612018",
+                          "cliente":  "Agrosuper",
+                          "campana":  "Super Cerdo",
+                          "tipo":  "Degustación",
+                          "cadena":  "Canal Tradicional",
+                          "nombre_local":  "Supermercado Cordillera (Los Quilos 949) - cód. 3200064630",
+                          "comuna":  "Machalí",
+                          "region":  "O\u0027Higgins",
+                          "fecha_inicio":  "2026-12-12",
+                          "fecha_termino":  "2026-12-12",
+                          "horario":  "15:00 a 20:00",
+                          "duracion_horas":  5,
+                          "cant_promotores":  1,
+                          "turnos":  1,
+                          "pago_por_turno":  18750,
+                          "compra_producto":  25000,
+                          "fondo_insumos":  3750,
+                          "gestion_counter":  25000,
+                          "observaciones":  "Jamones Super Cerdo (sin parrilla eléctrica). Producto se compra en el local. Counter y uniforme: retiro en sucursal Agrosuper Rancagua (Manuel Montt 4020) por Sell Out; contacto gestor Agrosuper Natalia Fernández. Paula Allimant confirmó gestión 10/12.",
+                          "msg_id":  "1a25fffcadc96de3",
+                          "asunto":  "Fwd: Activación Rancagua - Carlos Eyzaguirre"
                       }
                   ]
 }
